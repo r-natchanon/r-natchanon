@@ -1,39 +1,51 @@
-# Hi there, I'm Natchanon 👋 
+# Natchanon R.
 
-> Full-Stack & Mobile Developer | Passionate about Web & Mobile App Development
+**Software Engineer | Full-Stack & Mobile Developer**
 
----
-
-### 👨‍💻 About Me
-- 🔭 Currently working on **E-Commerce Systems** and **Mobile Applications**
-- 🌱 Expanding my skills in **TypeScript, Dart / Flutter, and Modern Web Tech**
-- 💬 Ask me about: **PHP, Web Development, Mobile Apps**
-- 📫 How to reach me: **your.email@example.com**
+Building scalable web solutions and cross-platform mobile applications with a focus on performance, clean architecture, and user experience.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## Professional Summary
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+* **Background:** Software developer with experience in end-to-end application development, specializing in backend web technologies and cross-platform mobile solutions.
+* **Core Competencies:** Clean code principles, RESTful API integration, relational database management, and state management.
+* **Current Focus:** Expanding expertise in scalable TypeScript architectures and modern mobile ecosystems.
 
 ---
 
-### 📌 Featured Projects
+## Technical Expertise
 
-* **🛒 E-commerce Website** — E-commerce web platform developed with PHP.
-* **📱 application-e-commerce** — Cross-platform mobile shopping app built with Dart / Flutter.
-* **💰 Share-Bill** — Bill-splitting web application powered by TypeScript.
-* **🧮 Loan-Calculator** — Financial loan calculation tool built using HTML & JavaScript.
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | PHP, TypeScript, Dart, JavaScript, HTML5/CSS3 |
+| **Mobile Development** | Flutter / Dart Cross-Platform Development |
+| **Web Development** | Frontend & Backend Architecture, RESTful APIs, Database Design |
+| **Tools & Version Control** | Git, GitHub, VS Code |
 
 ---
 
-### 📊 GitHub Stats
+## Key Projects
+
+### 🔹 [E-Commerce Web Platform](https://github.com/r-natchanon/E-commerce-website)
+* Developed a full-featured web application using **PHP**.
+* Designed and implemented database schemas, backend business logic, and session management.
+
+### 🔹 [E-Commerce Mobile Application](https://github.com/r-natchanon/application-e-commerce)
+* Architected a mobile shopping solution using **Dart** and modern mobile frameworks.
+* Focused on responsive UI implementation, state management, and seamless API communication.
+
+### 🔹 [Share-Bill Application](https://github.com/r-natchanon/Share-Bill)
+* Engineered a utility tool using **TypeScript** to compute complex expense sharing and bill partitioning.
+
+### 🔹 [Loan Calculator Engine](https://github.com/r-natchanon/Loan-Calculator)
+* Designed a responsive client-side financial application using **HTML5** and **JavaScript** for precise interest and repayment calculations.
+
+---
+
+## Performance Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=r-natchanon&show_icons=true&theme=dark" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=r-natchanon&layout=compact&theme=dark" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=r-natchanon&show_icons=true&theme=dark&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=r-natchanon&layout=compact&theme=dark&hide_border=true" width="48%" />
 </p>
