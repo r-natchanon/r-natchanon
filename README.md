@@ -18,7 +18,7 @@ Building scalable web solutions and cross-platform mobile applications with a fo
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | PHP, TypeScript, Dart, JavaScript, HTML5/CSS3 |
+| **Languages** | PHP, TypeScript, Node.js, JavaScript, HTML5/CSS3, React, Next.js |
 | **Mobile Development** | Flutter / Dart Cross-Platform Development |
 | **Web Development** | Frontend & Backend Architecture, RESTful APIs, Database Design |
 | **Tools & Version Control** | Git, GitHub, VS Code |
@@ -45,7 +45,3 @@ Building scalable web solutions and cross-platform mobile applications with a fo
 
 ## Performance Metrics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=r-natchanon&show_icons=true&theme=dark&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=r-natchanon&layout=compact&theme=dark&hide_border=true" width="48%" />
-</p>
